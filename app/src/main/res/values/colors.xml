@@ -1,0 +1,17 @@
+<resources>
+    <!-- Day colors -->
+    <color name="day_primary">#1E3A5F</color>
+    <color name="day_secondary_text">#888888</color>
+    <color name="day_background">#F3F6FA</color>
+    <color name="day_surface_container_high">#D6E4F0</color>
+    <color name="day_surface_container">#F0F4F8</color>
+    <color name="day_surface">#FFFFFF</color>
+
+    <!-- Night colors -->
+    <color name="night_primary">#8AB4F8</color>
+    <color name="night_secondary_text">#AAAAAA</color>
+    <color name="night_background">#121212</color>
+    <color name="night_surface_container_high">#2C2C2C</color>
+    <color name="night_surface_container">#1E1E1E</color>
+    <color name="night_surface">#000000</color>
+</resources>

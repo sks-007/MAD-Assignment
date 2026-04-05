@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_primary">#F8F9FB</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <color name="text_primary">#1D2129</color>
+    <color name="text_secondary">#5F6D7E</color>
+
+    <color name="accel_icon_bg">#D3F5F7</color>
+    <color name="accel_icon">#006C75</color>
+    <color name="accel_bar">#006C75</color>
+    <color name="accel_bar_bg">#E5E6EB</color>
+
+    <color name="light_icon_bg">#F9E9FF</color>
+    <color name="light_icon">#9E339F</color>
+    <color name="light_accent">#C084FC</color>
+
+    <color name="prox_icon_bg">#E3F9FF</color>
+    <color name="prox_icon">#08979C</color>
+
+    <color name="btn_start">#006C75</color>
+    <color name="btn_end">#00BEDE</color>
+
+    <color name="active_badge_bg">#D3F5F7</color>
+    <color name="active_badge_text">#006C75</color>
+</resources>

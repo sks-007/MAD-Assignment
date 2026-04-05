@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">My Gallery</string>
+    <string name="choose_folder">Choose Folder</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="image_details">Image Details</string>
+    <string name="delete_image">Delete Image</string>
+    <string name="confirm_delete_title">Delete forever?</string>
+    <string name="confirm_delete_msg">This image will be permanently removed from your gallery and cannot be recovered.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="image_name_label">Name: %s</string>
+    <string name="image_path_label">Path: %s</string>
+    <string name="image_size_label">Size: %s</string>
+    <string name="image_date_label">Date: %s</string>
+    <string name="select_folder_title">Select Folder</string>
+    <string name="permissions_required">Permissions required for gallery features</string>
+    <string name="error_creating_file">Error creating file</string>
+    <string name="image_deleted">Image deleted</string>
+    <string name="delete_failed">Failed to delete image</string>
+</resources>

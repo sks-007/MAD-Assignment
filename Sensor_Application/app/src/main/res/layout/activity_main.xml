@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/bg_primary">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/active_telemetry"
+        android:textColor="@color/text_primary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Simplified Accelerometer Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/accelerometer"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvAccelX"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/default_accel_x"
+        android:textColor="@color/text_secondary" />
+
+    <ProgressBar
+        android:id="@+id/pbAccelX"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progressTint="@color/accel_bar"
+        android:progressBackgroundTint="@color/accel_bar_bg"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvAccelY"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/default_accel_y"
+        android:textColor="@color/text_secondary" />
+
+    <ProgressBar
+        android:id="@+id/pbAccelY"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progressTint="@color/accel_bar"
+        android:progressBackgroundTint="@color/accel_bar_bg"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvAccelZ"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/default_accel_z"
+        android:textColor="@color/text_secondary" />
+
+    <ProgressBar
+        android:id="@+id/pbAccelZ"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progressTint="@color/accel_bar"
+        android:progressBackgroundTint="@color/accel_bar_bg"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Simplified Luminosity Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/luminosity"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvLightValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/default_light_value"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Simplified Proximity Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/proximity"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvProxStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/prox_status_far"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvProxValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/default_prox_value"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnRecording"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/stop_recording"
+        android:backgroundTint="@color/btn_start"
+        android:textColor="@color/white" />
+
+</LinearLayout>

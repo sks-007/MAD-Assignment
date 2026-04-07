@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensor Application</string>
+    <string name="active_telemetry">Active Telemetry</string>
+    <string name="telemetry_subtitle">Monitoring real-time environmental</string>
+    <string name="accelerometer">Accelerometer</string>
+    <string name="accel_subtitle">Three-axis kinetic motion</string>
+    <string name="active">ACTIVE</string>
+    <string name="x_axis">X-AXIS</string>
+    <string name="y_axis">Y-AXIS</string>
+    <string name="z_axis">Z-AXIS</string>
+    <string name="luminosity">Luminosity</string>
+    <string name="light_subtitle">Ambient light intensity</string>
+    <string name="lux_unit">Lux</string>
+    <string name="proximity">Proximity</string>
+    <string name="prox_subtitle">Object distance detection</string>
+    <string name="reading">READING</string>
+    <string name="cm_unit">cm</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="start_recording">Start Recording</string>
+
+    <!-- Placeholder values for sensors -->
+    <string name="default_accel_x">0.02 m/s²</string>
+    <string name="default_accel_y">9.81 m/s²</string>
+    <string name="default_accel_z">-0.14 m/s²</string>
+    <string name="default_light_value">342</string>
+    <string name="prox_status_far">FAR</string>
+    <string name="prox_status_near">NEAR</string>
+    <string name="default_prox_value">5.0 cm</string>
+
+    <!-- Content Descriptions -->
+    <string name="accel_icon_desc">Accelerometer sensor icon</string>
+    <string name="light_icon_desc">Light sensor icon</string>
+    <string name="prox_icon_desc">Proximity sensor icon</string>
+    <string name="stop_icon_desc">Stop recording icon</string>
+
+    <!-- Formats -->
+    <string name="accel_format">%.2f m/s²</string>
+    <string name="prox_format">%.1f cm</string>
+</resources>

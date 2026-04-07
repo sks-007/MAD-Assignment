@@ -1,0 +1,23 @@
+<resources>
+
+    <style name="Theme.CurrencyConvertor" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/day_primary</item>
+        <item name="android:textColorPrimary">@color/day_primary</item>
+        <item name="android:textColorSecondary">@color/day_secondary_text</item>
+        <item name="android:colorBackground">@color/day_background</item>
+
+        <!-- Surface colors for Material3 components -->
+        <item name="colorSurface">@color/day_surface</item>
+        <item name="colorOnSurface">@color/day_primary</item>
+        <item name="colorSurfaceVariant">@color/day_surface_container_high</item>
+        <item name="colorOnSurfaceVariant">@color/day_secondary_text</item>
+
+        <!-- Custom attributes used in layout -->
+        <item name="colorSurfaceContainerHigh">@color/day_surface_container_high</item>
+        <item name="colorSurfaceContainer">@color/day_surface_container</item>
+
+        <!-- Fix for Dialog inflation issue -->
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Material3.HeadlineSmall</item>
+    </style>
+
+</resources>

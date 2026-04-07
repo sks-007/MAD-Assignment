@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string name="currency_converter">Currency Converter</string>
+    <string name="exchange_rate_base">EXCHANGE RATE BASE</string>
+    <string name="default_amount">1,000.00</string>
+    <string name="default_currency">USD</string>
+    <string name="last_updated">Last updated: --</string>
+    <string name="last_updated_label">Last updated: %1$s</string>
+    <string name="last_updated_loading">Last updated: Loading...</string>
+    <string name="inr_symbol">₹</string>
+    <string name="indian_rupee">INDIAN RUPEE</string>
+    <string name="inr">INR</string>
+    <string name="format_inr">₹ %1$s</string>
+    <string name="format_eur">€ %1$s</string>
+    <string name="format_jpy">¥ %1$s</string>
+    <string name="format_usd">$ %1$s</string>
+    <string name="format_rate_inr">1 %1$s = ₹ %2$.4f</string>
+    <string name="format_rate_eur">1 %1$s = %2$.4f EUR</string>
+    <string name="format_rate_jpy">1 %1$s = %2$.4f JPY</string>
+    <string name="format_rate_usd">1 %1$s = %2$.4f USD</string>
+    <string name="default_inr_result">₹ 0.00</string>
+    <string name="default_inr_rate">1 USD = ₹ 0.0000</string>
+    <string name="default_eur_result">€ 0.00</string>
+    <string name="default_eur_rate">1 USD = 0.0000 EUR</string>
+    <string name="default_jpy_result">¥ 0.00</string>
+    <string name="default_jpy_rate">1 USD = 0.0000 JPY</string>
+    <string name="default_usd_result">$ 0.00</string>
+    <string name="default_usd_rate">1 USD = 1.0000 USD</string>
+    <string name="eur_symbol">€</string>
+    <string name="euro">EURO</string>
+    <string name="eur">EUR</string>
+    <string name="jpy_symbol">¥</string>
+    <string name="japanese_yen">JAPANESE YEN</string>
+    <string name="jpy">JPY</string>
+    <string name="usd_symbol">$</string>
+    <string name="us_dollar">US DOLLAR</string>
+    <string name="usd">USD</string>
+    <string name="app_settings">APP SETTINGS</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="converter">Converter</string>
+    <string name="settings">Settings</string>
+    <string name="desc_sync">Sync icon</string>
+    <string name="desc_settings">Settings icon</string>
+    <string name="desc_dropdown">Dropdown arrow</string>
+</resources>

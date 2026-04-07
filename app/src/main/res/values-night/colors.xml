@@ -1,13 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Colors -->
+    <color name="primary_blue">#9FA8DA</color>
+    <color name="header_text">#C5CAE9</color>
+
     <!-- Dark Theme -->
     <color name="app_bg">#121212</color>
-    <color name="card_bg">#242424</color>
-    <color name="streaming_card_bg">#333333</color>
-    <color name="text_main">#FFFFFF</color>
+    <color name="card_bg">#1E1E1E</color>
+    <color name="streaming_card_bg">#2C2C2C</color>
+    <color name="text_main">#E1E1E1</color>
     <color name="text_sub">#A0A0A0</color>
-    <color name="control_btn_bg">#3D3D3D</color>
+    <color name="control_btn_bg">#2C2C2C</color>
     <color name="icon_main">#9FA8DA</color>
-    <color name="divider_color">#333333</color>
-    <color name="black">#FFFFFF</color> <!-- Invert black/white for text if used directly -->
+    <color name="divider_color">#2C2C2C</color>
+
+    <!-- Required by activity_main.xml -->
+    <color name="background">@color/app_bg</color>
+    <color name="text_primary">@color/text_main</color>
+    <color name="text_secondary">@color/text_sub</color>
+    <color name="text_tertiary">#757575</color>
+    <color name="player_bg">#000000</color>
+    <color name="primary_accent">@color/primary_blue</color>
 </resources>

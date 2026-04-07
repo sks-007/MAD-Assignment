@@ -16,4 +16,12 @@
     <color name="control_btn_bg">#E0E4F5</color>
     <color name="icon_main">#303F9F</color>
     <color name="divider_color">#EEEEEE</color>
+
+    <!-- Required by activity_main.xml -->
+    <color name="background">@color/app_bg</color>
+    <color name="text_primary">@color/text_main</color>
+    <color name="text_secondary">@color/text_sub</color>
+    <color name="text_tertiary">#9E9E9E</color>
+    <color name="player_bg">#2C2C2C</color>
+    <color name="primary_accent">@color/primary_blue</color>
 </resources>

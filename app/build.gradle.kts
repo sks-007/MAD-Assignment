@@ -4,11 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.currencyconverter"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.currencyconverter"
@@ -43,4 +39,11 @@ dependencies {
     androidTestImplementation(libs.espresso.core)
     implementation("androidx.cardview:cardview:1.0.0")
     implementation("com.google.android.material:material:1.11.0")
+    
+    // Volley for API calls as requested
+    implementation("com.android.volley:volley:1.2.1")
+    
+    // Keeping Retrofit just in case, but will use Volley for the main logic
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
 }

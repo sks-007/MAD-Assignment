@@ -5,6 +5,7 @@ import android.hardware.SensorEvent;
 import android.hardware.SensorEventListener;
 import android.hardware.SensorManager;
 import android.os.Bundle;
+import android.widget.Button;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
@@ -21,7 +22,7 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
     private TextView tvLightValue;
     private TextView tvProxStatus, tvProxValue;
     
-    private TextView btnRecording;
+    private Button btnRecording;
     private boolean isRecording = true;
 
     @Override
@@ -133,7 +134,12 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
             float proximity = event.values[0];
             tvProxValue.setText(getString(R.string.prox_format, proximity));
             
-            if (proximity < event.sensor.getMaximumRange()) {
+            // Proximity sensor logic: 
+            // Many sensors are binary (0 for near, maxRange for far).
+            // Using a threshold of 3cm or half of maxRange for better reliability.
+            float threshold = Math.min(event.sensor.getMaximumRange() / 2, 3.0f);
+            
+            if (proximity <= threshold) {
                 tvProxStatus.setText(R.string.prox_status_near);
             } else {
                 tvProxStatus.setText(R.string.prox_status_far);

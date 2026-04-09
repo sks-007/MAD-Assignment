@@ -84,16 +84,6 @@ MAD-Assignment/
 
 ---
 
-## 📌 Key Learnings
-
-- Working with Android hardware sensors  
-- Media handling and streaming integration  
-- Scoped storage and file management  
-- REST API integration  
-- UI/UX design using Material Components  
-- Efficient lifecycle and resource management  
-
----
 
 ## ⭐ Acknowledgment
 
